@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b6ca8"/>
+      <stop offset="1" stop-color="#0b1d2a"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="0.5" stop-color="#ffb703"/>
+      <stop offset="1" stop-color="#b07d00"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#sky)"/>
+  <!-- clouds -->
+  <g fill="rgba(255,255,255,0.18)">
+    <ellipse cx="120" cy="150" rx="60" ry="26"/>
+    <ellipse cx="400" cy="370" rx="74" ry="30"/>
+  </g>
+  <!-- star ring -->
+  <circle cx="408" cy="130" r="30" fill="none" stroke="#ffd166" stroke-width="8"/>
+  <text x="408" y="143" font-size="34" text-anchor="middle" fill="#ffd166" font-family="sans-serif">★</text>
+  <!-- airplane -->
+  <g transform="translate(256 270) rotate(-18)">
+    <!-- wings -->
+    <polygon points="20,-10 -40,-10 -70,-80 -36,-80 -8,-16" fill="#9c6f00"/>
+    <polygon points="20,10 -40,10 -70,80 -36,80 -8,16" fill="#9c6f00"/>
+    <!-- fuselage -->
+    <polygon points="120,0 70,-22 -70,-20 -96,-12 -96,12 -70,20 70,22" fill="url(#body)"/>
+    <!-- tail -->
+    <polygon points="-70,-12 -100,-12 -92,-64 -64,-18" fill="#9c6f00"/>
+    <!-- cockpit -->
+    <ellipse cx="40" cy="-10" rx="26" ry="9" fill="rgba(120,210,255,0.85)"/>
+    <!-- exhaust -->
+    <polygon points="-96,-7 -150,0 -96,7" fill="#ff6b35"/>
+  </g>
+</svg>
